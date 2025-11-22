@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bordados El Zótano</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+ 
+  <!-- HEADER -->
+  <header class="header">
+    <a href="index.html" class="logo">
+      <img src="img/brand/logo.svg" alt="Bordados El Zotano" />
+    </a>
+
+    <nav class="navbar">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#especialidades">Especialidades</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-right">
+      <a 
+        href="https://api.whatsapp.com/send?phone=51937334430" 
+        target="_blank" 
+        rel="noopener noreferrer" 
+        class="cta-button pulse">
+        ¡Cotiza por WhatsApp!
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="hero-section">
+      <canvas id="sparkle-canvas"></canvas>
+      <div class="hero-content">
+        <h1 class="shiny-text">Pasión y tradición en cada bordado</h1>
+        <p>Alquiler, venta y confección de trajes para Diablada, Morenada y Kullawada.</p>
+        <div class="hero-buttons">
+          <a href="catalogo.html" class="btn btn-primary">Ver Catálogo</a>
+          <a 
+            href="https://api.whatsapp.com/send?phone=51937334430" 
+            class="btn btn-secondary" 
+            target="_blank" 
+            rel="noopener noreferrer">
+            Contactar
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="content-section">
+      <div class="section-container">
+        <h2 class="section-title">Nuestros Servicios</h2>
+        <p class="section-subtitle">Calidad artesanal, puntualidad y brillo profesional.</p>
+
+        <div class="cards-3">
+          <article class="card animate-on-scroll">
+            <i class="fas fa-tshirt service-icon"></i>
+            <h3>Alquiler de Trajes</h3>
+            <p>Stock impecable, limpieza y tallas variadas para tu evento.</p>
+            <a 
+              class="link-cta" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              href="https://api.whatsapp.com/send?phone=51937334430&text=Hola,%20me%20interesa%20alquilar%20un%20traje.">
+              Consultar alquiler <i class="fab fa-whatsapp"></i>
+            </a>
+          </article>
+
+          <article class="card animate-on-scroll">
+            <i class="fas fa-store service-icon"></i>
+            <h3>Venta de Trajes</h3>
+            <p>Nuevos o de ocasión, con bordado premium y garantía.</p>
+            <a 
+              class="link-cta" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              href="https://api.whatsapp.com/send?phone=51937334430&text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20venta%20de%20trajes.">
+              Consultar venta <i class="fab fa-whatsapp"></i>
+            </a>
+          </article>
+
+          <article class="card animate-on-scroll">
+            <i class="fas fa-cut service-icon"></i>
+            <h3>Confección a Medida</h3>
+            <p>Diseños especiales para fraternidades, precisión y brillo únicos.</p>
+            <a 
+              class="link-cta" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              href="https://api.whatsapp.com/send?phone=51937334430&text=Hola,%20quisiera%20cotizar%20una%20confecci%C3%B3n%20a%20medida.">
+              Cotizar diseño <i class="fab fa-whatsapp"></i>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESPECIALIDADES -->
+    <section id="especialidades" class="content-section bg-soft">
+      <div class="section-container">
+        <h2 class="section-title">Nuestras Especialidades</h2>
+
+        <div class="cards-3">
+          <article class="card card-hero animate-on-scroll"
+                   style="--hero-img:url('img/sections/specialties/diablada-01.webp')">
+            <div class="card-hero-media"></div>
+            <div class="card-body card-hero-body">
+              <h3>Diablada</h3>
+              <p>Máscaras imponentes, bordados intensos y la fuerza de la danza.</p>
+              <a href="catalogo.html#diablada" class="btn btn-primary">Ver Diablada</a>
+            </div>
+          </article>
+
+          <article class="card card-hero animate-on-scroll"
+                   style="--hero-img:url('img/sections/specialties/morenada-01.webp')">
+            <div class="card-hero-media"></div>
+            <div class="card-body card-hero-body">
+              <h3>Morenada</h3>
+              <p>Lujo y elegancia en cada detalle, tradición que brilla.</p>
+              <a href="catalogo.html#morenada" class="btn btn-primary">Ver Morenada</a>
+            </div>
+          </article>
+
+          <article class="card card-hero animate-on-scroll"
+                   style="--hero-img:url('img/sections/specialties/kullawada-01.webp')">
+            <div class="card-hero-media"></div>
+            <div class="card-body card-hero-body">
+              <h3>Kullawada</h3>
+              <p>Hilanderos y tejedoras: color, símbolos y fineza artesanal.</p>
+              <a href="catalogo.html#kullawada" class="btn btn-primary">Ver Kullawada</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section id="nosotros" class="content-section">
+      <div class="section-container grid-2">
+        <div class="media shadow-xl animate-on-scroll media-hero">
+          <img src="img/sections/taller/taller.webp" alt="Taller de Bordados" />
+          <a href="catalogo.html" class="btn btn-primary media-cta">
+            Explorar Catálogo
+          </a>
+        </div>
+
+        <div>
+          <h2 class="section-title">Más que bordados, somos tradición</h2>
+          <p>Con más de <strong>10 años</strong> preservando la cultura, creamos piezas únicas con técnicas finas de bordado y acabados premium.</p>
+          <p>Atendemos a fraternidades y grupos, cuidamos la puntualidad y el brillo escénico.</p>
+        </div>
+      </div>
+
+      <!-- ÁLBUM -->
+      <div class="section-container album-section">
+        <h3 class="album-title">Nuestro álbum en eventos</h3>
+        <p class="album-subtitle">
+          Así lucen nuestros trajes en entradas, pasacalles y presentaciones especiales.
+        </p>
+
+        <div class="album-carousel-wrapper">
+          <button class="album-nav album-prev" aria-label="Anterior">&lt;</button>
+
+          <div class="album-carousel">
+            <!-- 1 -->
+            <article class="album-item animate-on-scroll"
+                     style="--album-img:url('img/sections/album/album-01.webp')">
+              <div class="album-overlay">
+                <span class="album-tag">Diablada</span>
+                <p>Entrada 2024 – Diablos principales en primera fila.</p>
+              </div>
+            </article>
+
+            <!-- 2 -->
+            <article class="album-item animate-on-scroll"
+                     style="--album-img:url('img/sections/album/album-02.webp')">
+              <div class="album-overlay">
+                <span class="album-tag">Morenada</span>
+                <p>Fraternidad invitada brillando en el pasacalle.</p>
+              </div>
+            </article>
+
+            <!-- 3 -->
+            <article class="album-item animate-on-scroll"
+                     style="--album-img:url('img/sections/album/album-03.webp')">
+              <div class="album-overlay">
+                <span class="album-tag">Kullawada</span>
+                <p>Hilanderos y tejedoras en coreografía central.</p>
+              </div>
+            </article>
+
+            <!-- 4 -->
+            <article class="album-item animate-on-scroll"
+                     style="--album-img:url('img/sections/album/album-04.webp')">
+              <div class="album-overlay">
+                <span class="album-tag">Detalle</span>
+                <p>Bordados en alto relieve captados en escena.</p>
+              </div>
+            </article>
+
+            <!-- 5 -->
+            <article class="album-item animate-on-scroll"
+                     style="--album-img:url('img/sections/album/album-03.webp')">
+              <div class="album-overlay">
+                <span class="album-tag">Fraternidad</span>
+                <p>Conjunto completo listo para el ingreso.</p>
+              </div>
+            </article>
+
+            <!-- 6 -->
+            <article class="album-item animate-on-scroll"
+                     style="--album-img:url('img/sections/album/album-03.webp')">
+              <div class="album-overlay">
+                <span class="album-tag">Estreno</span>
+                <p>Nuevos diseños presentados en la última festividad.</p>
+              </div>
+            </article>
+          </div>
+
+          <button class="album-nav album-next" aria-label="Siguiente">&gt;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="content-section bg-soft">
+      <div class="section-container">
+        <h2 class="section-title">Hablemos</h2>
+        <p class="section-subtitle">¿Listo para brillar? Escríbenos o visítanos.</p>
+
+        <div class="contacto-grid">
+          <div>
+            <h3>Información</h3>
+            <p><i class="fas fa-map-marker-alt"></i> Av. El Sol 1767, Puno</p>
+            <p>
+              <i class="fab fa-whatsapp"></i> 
+              <a 
+                href="https://api.whatsapp.com/send?phone=937334430" 
+                target="_blank" 
+                rel="noopener noreferrer">
+                +51 937 334 430
+              </a>
+            </p>
+            <p>
+              <i class="fas fa-envelope"></i> 
+              <a href="mailto:bordados.elzotano@gmail.com" target="_blank" rel="noopener noreferrer">
+                bordados.elzotano@gmail.com
+              </a>
+            </p>
+            <p><i class="fas fa-clock"></i> Lunes a Sábado: 9:00 – 19:00</p>
+            <div class="social-icons">
+              <a 
+                href="https://www.facebook.com/Bordados.ElZotano/" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a 
+                href="https://www.instagram.com/bordados.elzotano/" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a 
+                href="https://www.tiktok.com/@bordados.el.zotano" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                aria-label="TikTok">
+                <i class="fab fa-tiktok"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="mapa">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3838.1481707605913!2d-70.02267287486879!3d-15.848807884799132!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x915d698ee9b40113%3A0xe706d971dc7eee99!2s%22El%20Zotano%22!5e0!3m2!1sen!2spe!4v1763764930562!5m2!1sen!2spe" 
+              width="100%" 
+              height="350" 
+              style="border:0; border-radius:14px;" 
+              allowfullscreen 
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- WHATSAPP FLOAT -->
+  <a 
+    href="https://api.whatsapp.com/send?phone=51937334430" 
+    class="whatsapp-float pulse" 
+    target="_blank" 
+    rel="noopener noreferrer"
+    aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="section-container footer-grid">
+      <div>
+        <h4>Bordados El Zótano</h4>
+        <p>Artesanía, cultura y brillo escénico en cada puntada.</p>
+      </div>
+      <div>
+        <h4>Enlaces</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#especialidades">Especialidades</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servicios</h4>
+        <ul>
+          <li>Alquiler</li>
+          <li>Venta</li>
+          <li>Confección a medida</li>
+          <li>Pedidos para fraternidades</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Síguenos</h4>
+        <div class="social-icons-footer">
+          <a 
+            href="https://www.facebook.com/Bordados.ElZotano/" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+
+          <a 
+            href="https://www.instagram.com/bordados.elzotano/" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+
+          <a 
+            href="https://www.tiktok.com/@bordados.el.zotano" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            aria-label="TikTok">
+            <i class="fab fa-tiktok"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Bordados EL Zótano. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script defer src="script.js"></script>
+</body>
+</html>

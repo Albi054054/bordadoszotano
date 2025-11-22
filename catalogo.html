@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo – Bordados El Zótano</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="gallery-page">
+
+  <!-- HEADER -->
+  <header class="header">
+    <a href="index.html" class="logo">
+      <img src="img/brand/logo.svg" alt="Bordados El Zotano" />
+    </a>
+
+    <nav class="navbar">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#inicio">Inicio</a></li>
+        <li><a href="index.html#servicios">Servicios</a></li>
+        <li><a href="index.html#especialidades">Especialidades</a></li>
+        <li><a href="index.html#nosotros">Nosotros</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+        <li><a href="catalogo.html" class="active">Catálogo</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-right">
+      <a 
+        href="https://api.whatsapp.com/send?phone=51937334430" 
+        target="_blank" 
+        rel="noopener noreferrer"
+        class="cta-button pulse">
+        ¡Cotiza por WhatsApp!
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO DEL CATÁLOGO -->
+  <section class="catalogo-header">
+    <h1>Catálogo de Trajes</h1>
+    <p>Piezas de Diablada, Morenada, Kullawada y Estrenos listas para alquiler y venta.</p>
+  </section>
+
+  <!-- FILTROS -->
+  <section class="catalogo-filtros">
+    <button class="filter-btn active" data-filter="all">Todo</button>
+    <button class="filter-btn" data-filter="diablada">Diablada</button>
+    <button class="filter-btn" data-filter="morenada">Morenada</button>
+    <button class="filter-btn" data-filter="kullawada">Kullawada</button>
+    <button class="filter-btn" data-filter="estrenos">Estrenos</button>
+  </section>
+
+  <!-- GRID DE TARJETAS -->
+  <section class="catalogo-grid">
+
+    <!-- DIABLADA -->
+    <article 
+      class="catalog-item animate-on-scroll" 
+      data-category="diablada"
+      data-title="Traje Diablada Dorado Rojo"
+      data-desc="Traje completo con bordado en alto relieve, tonos dorados y rojos, ideal para primeras filas."
+      data-img="img/diablada/diablada-01.webp">
+      <div class="catalog-media">
+        <img src="img/catalog/diablada/diablada-01.webp" loading="lazy" alt="Traje Diablada Dorado Rojo">
+      </div>
+      <div class="catalog-body">
+        <div class="item-tags">
+          <span class="tag">Diablada</span>
+          <span class="tag">Traje principal</span>
+        </div>
+        <h3>Traje Diablada Dorado Rojo</h3>
+        <p>Traje completo con bordado en alto relieve, tonos dorados y rojos, ideal para primeras filas.</p>
+
+        <!-- Botón principal -->
+        <a class="btn btn-primary catalog-main-cta">
+          Cotizar
+        </a>
+
+        <!-- Opciones específicas -->
+        <div class="catalog-actions">
+          <a class="catalog-cta" data-type="venta">Venta</a>
+          <a class="catalog-cta" data-type="alquiler">Alquiler</a>
+          <a class="catalog-cta" data-type="confeccion">Confección</a>
+        </div>
+      </div>
+    </article>
+
+    <article 
+      class="catalog-item animate-on-scroll" 
+      data-category="diablada"
+      data-title="Máscara Diablada Clásica"
+      data-desc="Máscara imponente con aplicaciones metálicas, cuernos estilizados y acabado brillante."
+      data-img="img/diablada/diablada-02.webp">
+      <div class="catalog-media">
+        <img src="img/catalog/diablada/diablada-01.webp" loading="lazy" alt="Máscara Diablada Clásica">
+      </div>
+      <div class="catalog-body">
+        <div class="item-tags">
+          <span class="tag">Diablada</span>
+          <span class="tag">Máscara</span>
+        </div>
+        <h3>Máscara Diablada Clásica</h3>
+        <p>Máscara imponente con aplicaciones metálicas, cuernos estilizados y acabado brillante.</p>
+
+        <a class="btn btn-primary catalog-main-cta">
+          Cotizar
+        </a>
+
+        <div class="catalog-actions">
+          <a class="catalog-cta" data-type="venta">Venta</a>
+          <a class="catalog-cta" data-type="alquiler">Alquiler</a>
+          <a class="catalog-cta" data-type="confeccion">Confección</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- MORENADA -->
+    <article 
+      class="catalog-item animate-on-scroll" 
+      data-category="morenada"
+      data-title="Traje Morenada Azul Dorado"
+      data-desc="Diseño con detalles en piedras y lentejuelas, pensado para pasacalles y entradas festivas."
+      data-img="img/morenada/morenada-01.webp">
+      <div class="catalog-media">
+        <img src="img/catalog/morenada/morenada-01.webp" loading="lazy" alt="Traje Morenada Azul Dorado">
+      </div>
+      <div class="catalog-body">
+        <div class="item-tags">
+          <span class="tag">Morenada</span>
+          <span class="tag">Traje masculino</span>
+        </div>
+        <h3>Traje Morenada Azul Dorado</h3>
+        <p>Diseño con detalles en piedras y lentejuelas, pensado para pasacalles y entradas festivas.</p>
+
+        <a class="btn btn-primary catalog-main-cta">
+          Cotizar
+        </a>
+
+        <div class="catalog-actions">
+          <a class="catalog-cta" data-type="venta">Venta</a>
+          <a class="catalog-cta" data-type="alquiler">Alquiler</a>
+          <a class="catalog-cta" data-type="confeccion">Confección</a>
+        </div>
+      </div>
+    </article>
+
+    <article 
+      class="catalog-item animate-on-scroll" 
+      data-category="morenada"
+      data-title="Traje Femenino Morenada"
+      data-desc="Falda en capas y bordados finos que acompañan el movimiento de la danza."
+      data-img="img/morenada/morenada-02.webp">
+      <div class="catalog-media">
+        <img src="img/catalog/morenada/morenada-01.webp" loading="lazy" alt="Traje Femenino Morenada">
+      </div>
+      <div class="catalog-body">
+        <div class="item-tags">
+          <span class="tag">Morenada</span>
+          <span class="tag">Traje femenino</span>
+        </div>
+        <h3>Traje Femenino Morenada</h3>
+        <p>Falda en capas y bordados finos que acompañan el movimiento de la danza.</p>
+
+        <a class="btn btn-primary catalog-main-cta">
+          Cotizar
+        </a>
+
+        <div class="catalog-actions">
+          <a class="catalog-cta" data-type="venta">Venta</a>
+          <a class="catalog-cta" data-type="alquiler">Alquiler</a>
+          <a class="catalog-cta" data-type="confeccion">Confección</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- KULLAWADA -->
+    <article 
+      class="catalog-item animate-on-scroll" 
+      data-category="kullawada"
+      data-title="Traje Kullawada Tradicional"
+      data-desc="Inspirado en hilanderos y tejedoras, con cintas y aplicaciones que evocan el trabajo textil."
+      data-img="img/kullawada/kullawada-01.webp">
+      <div class="catalog-media">
+        <img src="img/catalog/kullawada/kullawada-01.webp" loading="lazy" alt="Traje Kullawada Tradicional">
+      </div>
+      <div class="catalog-body">
+        <div class="item-tags">
+          <span class="tag">Kullawada</span>
+          <span class="tag">Traje principal</span>
+        </div>
+        <h3>Traje Kullawada Tradicional</h3>
+        <p>Inspirado en hilanderos y tejedoras, con cintas y aplicaciones que evocan el trabajo textil.</p>
+
+        <a class="btn btn-primary catalog-main-cta">
+          Cotizar
+        </a>
+
+        <div class="catalog-actions">
+          <a class="catalog-cta" data-type="venta">Venta</a>
+          <a class="catalog-cta" data-type="alquiler">Alquiler</a>
+          <a class="catalog-cta" data-type="confeccion">Confección</a>
+        </div>
+      </div>
+    </article>
+
+    <article 
+      class="catalog-item animate-on-scroll" 
+      data-category="kullawada"
+      data-title="Accesorios Kullawada"
+      data-desc="Gorros, fajas y complementos bordados para completar el conjunto."
+      data-img="img/kullawada/kullawada-02.webp">
+      <div class="catalog-media">
+        <img src="img/catalog/kullawada/kullawada-01.webp" loading="lazy" alt="Accesorios Kullawada">
+      </div>
+      <div class="catalog-body">
+        <div class="item-tags">
+          <span class="tag">Kullawada</span>
+          <span class="tag">Accesorios</span>
+        </div>
+        <h3>Accesorios Kullawada</h3>
+        <p>Gorros, fajas y complementos bordados para completar el conjunto.</p>
+
+        <a class="btn btn-primary catalog-main-cta">
+          Cotizar
+        </a>
+
+        <div class="catalog-actions">
+          <a class="catalog-cta" data-type="venta">Venta</a>
+          <a class="catalog-cta" data-type="alquiler">Alquiler</a>
+          <a class="catalog-cta" data-type="confeccion">Confección</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- ESTRENOS -->
+    <article 
+      class="catalog-item animate-on-scroll" 
+      data-category="estrenos"
+      data-title="Estreno Diablada Edición Especial"
+      data-desc="Nueva colección con diseño exclusivo para la próxima festividad, disponible por tiempo limitado."
+      data-img="img/estrenos/estreno-01.webp">
+      <div class="catalog-media">
+        <img src="img/catalog/estreno/estreno-01.webp" loading="lazy" alt="Estreno Diablada edición especial">
+      </div>
+      <div class="catalog-body">
+        <div class="item-tags">
+          <span class="tag">Estrenos</span>
+          <span class="tag">Diablada</span>
+        </div>
+        <h3>Estreno Diablada Edición Especial</h3>
+        <p>Nueva colección con diseño exclusivo para la próxima festividad, disponible por tiempo limitado.</p>
+
+        <a class="btn btn-primary catalog-main-cta">
+          Cotizar
+        </a>
+
+        <div class="catalog-actions">
+          <a class="catalog-cta" data-type="venta">Venta</a>
+          <a class="catalog-cta" data-type="alquiler">Alquiler</a>
+          <a class="catalog-cta" data-type="confeccion">Confección</a>
+        </div>
+      </div>
+    </article>
+
+    <article 
+      class="catalog-item animate-on-scroll" 
+      data-category="estrenos"
+      data-title="Estreno Morenada Colección 2025"
+      data-desc="Bordado contemporáneo que mantiene la esencia de la Morenada, ideal para estrenar fraternidad."
+      data-img="img/estrenos/estreno-02.webp">
+      <div class="catalog-media">
+        <img src="img/catalog/estreno/estreno-01.webp" loading="lazy" alt="Estreno Morenada colección 2025">
+      </div>
+      <div class="catalog-body">
+        <div class="item-tags">
+          <span class="tag">Estrenos</span>
+          <span class="tag">Morenada</span>
+        </div>
+        <h3>Estreno Morenada Colección 2025</h3>
+        <p>Bordado contemporáneo que mantiene la esencia de la Morenada, ideal para estrenar fraternidad.</p>
+
+        <a class="btn btn-primary catalog-main-cta">
+          Cotizar
+        </a>
+
+        <div class="catalog-actions">
+          <a class="catalog-cta" data-type="venta">Venta</a>
+          <a class="catalog-cta" data-type="alquiler">Alquiler</a>
+          <a class="catalog-cta" data-type="confeccion">Confección</a>
+        </div>
+      </div>
+    </article>
+
+  </section>
+  <!-- WHATSAPP FLOAT -->
+  <a 
+    href="https://api.whatsapp.com/send?phone=51937334430" 
+    class="whatsapp-float pulse" 
+    target="_blank" 
+    rel="noopener noreferrer"
+    aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="section-container footer-grid">
+      <div>
+        <h4>Bordados El Zótano</h4>
+        <p>Artesanía, cultura y brillo escénico en cada puntada.</p>
+      </div>
+      <div>
+        <h4>Enlaces</h4>
+        <ul>
+          <li><a href="index.html#inicio">Inicio</a></li>
+          <li><a href="index.html#servicios">Servicios</a></li>
+          <li><a href="index.html#especialidades">Especialidades</a></li>
+          <li><a href="index.html#nosotros">Nosotros</a></li>
+          <li><a href="index.html#contacto">Contacto</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servicios</h4>
+        <ul>
+          <li>Alquiler</li>
+          <li>Venta</li>
+          <li>Confección a medida</li>
+          <li>Pedidos para fraternidades</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Síguenos</h4>
+        <div class="social-icons-footer">
+          <a 
+            href="https://www.facebook.com/Bordados.ElZotano/" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a 
+            href="https://www.instagram.com/bordados.elzotano/" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a 
+            href="https://www.tiktok.com/@bordados.el.zotano" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            aria-label="TikTok">
+            <i class="fab fa-tiktok"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Bordados El Zótano. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script defer src="script.js"></script>
+</body>
+</html>
